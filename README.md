@@ -3,3 +3,4 @@ A distributed conversation archival and retrieval platform that ingests exported
 ## Service Repo Links
 - [Entity Service](https://github.com/Ayush-Thakur-geek/NeuroIndexEntityService)
 - [Parse Service](https://github.com/Ayush-Thakur-geek/NeuroIndexParserService)
+- [Auth Service](https://github.com/Ayush-Thakur-geek/NeuroIndexAuthService)
